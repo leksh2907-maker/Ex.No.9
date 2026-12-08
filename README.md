@@ -1,7 +1,7 @@
 # Ex. No. 9 – Exploration of Prompting Techniques for Video Generation
 
 **Date:** 08/12/2026  
-**Register No.:** 212224040015
+**Register No.:** 212225040198
 
 ## Aim
 To explore prompting techniques for generating images and videos with AI models, and demonstrate how simple and detailed prompts influence visual quality, coherence, and style.
