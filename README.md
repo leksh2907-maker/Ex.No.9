@@ -1,53 +1,83 @@
-# Ex.No.9 Exploration of Prompting Techniques for Video Generation
+# Ex. No. 9 – Exploration of Prompting Techniques for Video Generation
 
-# Date:
-# Reg. No.:
+**Date:** 08/12/2026  
+**Register No.:** 212224040015
 
-# Aim:
-To demonstrate the ability of text-to-Video generation tools to reproduce an existing Video by crafting precise prompts. The goal is to identify key elements within the Video and use these details to generate an Video as close as possible to the original.
-## Procedure:
-1.	Analyze the Generated Video:
-○	Examine the Video carefully, noting key elements such as:
-■	Objects/Subjects (e.g., people, animals, objects)
-■	Colors (e.g., dominant hues, contrasts)
-■	Textures (e.g., smooth, rough, glossy)
-■	Lighting (e.g., bright, dim, shadows)
-■	Background (e.g., outdoor, indoor, simple, detailed)
-■	Composition (e.g., focal points, perspective)
-■	Style (e.g., realistic, artistic, cartoonish)
-2.	Create the Basic Prompt:
-○	Write an initial, simple description of the Video. For example, if the Video shows a landscape, the prompt could be "A serene landscape with mountains and a river."
-3.	Refine the Prompt with More Detail:
-○	Add specific details such as colors, mood, and time of day. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, and a few trees along the shore."
-4.	Identify Style and Artistic Influences:
-○	If the Video has a particular style (e.g., impressionist painting, realistic photography, minimalistic), include that in the prompt. For example: "A serene landscape in the style of a watercolor painting with soft, blended colors."
-5.	Adjust and Fine-tune:
-○	Refine the prompt further by adding specific instructions about elements like textures, weather conditions, or any other distinctive features in the Video. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, a few trees along the shore, and soft, pastel tones in the clouds."
-6.	Generate the Video:
-○	Use the crafted prompt to generate the Video in a text-to-Video model (e.g., DALL·E, Stable Diffusion, MidJourney).
-7.	Compare the Generated Video with the Original:
-○	Assess how closely the generated Video matches the original in terms of colors, composition, subject, and style. Note the differences and refine the prompt if necessary.
-Tools/LLMs for Video Generation:
-●	DALL·E (by OpenAI): A text-to-Video generation tool capable of creating detailed Videos from textual prompts.
-○	Website: DALL·E
-●	Stable Diffusion: An open-source model for generating Videos from text prompts, known for its flexibility and customizable outputs.
-○	Website: Stable Diffusion
-●	MidJourney: A popular AI tool for generating visually striking and creative Videos based on text descriptions.
-○	Website: MidJourney
+## Aim
+To explore prompting techniques for generating images and videos with AI models, and demonstrate how simple and detailed prompts influence visual quality, coherence, and style.
 
-# Instructions:
-1.	Examine the Given Video: Study the Video to understand its key features—objects, colors, lighting, composition, and any stylistic choices.
-2.	Write the Basic Prompt: Start with a simple description of the primary elements in the Video (e.g., "A sunset over a mountain range").
-3.	Refine and Add Details: Improve the prompt by incorporating specifics like colors, shapes, textures, and style (e.g., "A sunset over purple mountains, with a golden sky and a calm river flowing through the valley").
-4.	Use the Selected Tool: Choose an Video generation model (e.g., DALL·E, Stable Diffusion, or MidJourney) and input the refined prompt.
-5.	Iterate and Adjust: If the initial result isn't quite right, adjust the prompt further based on the differences observed between the generated and original Video.
-6.	Save and Document: Save the generated Video and document your prompt alongside any observations on how the output compares to the original.
+## Note on the Experiment Setup
+No original video was attached. This report therefore uses an illustrative mountain-river sunset scene instead of claiming to reproduce a supplied video. To compare prompt detail visually, one still image was generated from a simple prompt and one from a detailed prompt. One detailed-prompt video sample was also generated and inspected. The report does not claim a direct video-to-video comparison between simple and detailed prompts.
 
-# Deliverables:
-1.	The Original Video: Provided Video for reference.
-2.	The Final Generated Video: The Video created using your refined prompt.
-3.	Prompts Used: The text prompts created during the experiment.
-4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
+## Tools Used
+- Manus AI image-generation tool for the simple-prompt and detailed-prompt still images.
+- MiniMax H3 text-to-video model for one five-second video sample.
+- FFmpeg and ffprobe for extracting a preview frame and checking video properties.
 
-## Conclusion:
-By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
+## Procedure
+1. Select a consistent subject: a mountain river valley at sunset.
+2. Write a short basic prompt describing only the subject and setting.
+3. Refine the prompt with composition, colors, lighting, style, and scene details.
+4. Generate a still image using the simple prompt and another using the detailed prompt.
+5. Create one video using the detailed prompt, including visible action and camera direction.
+6. Inspect the generated images and video, noting subject, composition, style, motion, and consistency.
+7. Record similarities, differences, and limitations.
+
+## Prompts Used
+
+### Basic Prompt
+> A sunset over mountains and a river.
+
+### Detailed Still-Image Prompt
+> Wide cinematic storybook digital painting of a calm alpine river valley at sunset. The river begins in the lower center foreground and winds into the center distance, reflecting coral pink and golden light. A prominent violet mountain peak stands just right of center, with layered lavender and indigo ridges on both sides. A small pale sun sits low left of center beneath soft pink clouds in a warm apricot-gold sky. Dark evergreen trees line the right riverbank; rounded rocks and golden grasses frame the foreground. Atmospheric perspective, painterly brush texture, warm sunset highlights against cool purple shadows, serene mood, balanced wide composition, no people, buildings, text, or watermark.
+
+### Detailed Video Prompt
+> A single continuous cinematic storybook-style shot of a peaceful alpine river valley at sunset. The camera makes a very slow forward push from a rocky, grass-framed riverbank toward the winding reflective river and layered violet mountains. A small golden sun hangs low just left of center; soft pink clouds drift subtly across an apricot sky. The river surface ripples gently and carries shimmering coral and gold reflections. Dark evergreen trees on the right bank remain steady, with warm light on the foreground grasses and cool indigo shadows in the mountains. Maintain the same composition and painterly texture throughout; calm, coherent, natural motion, no scene cuts, no people, no buildings, no text.
+
+## Generated Still Images
+
+### Simple Prompt Result
+<img width="2816" height="1584" alt="ex9_simple_prompt_image" src="https://github.com/user-attachments/assets/d27ec00a-bcac-4b6e-ae92-dc03d0553b6b" />
+
+### Detailed Prompt Result
+<img width="2816" height="1584" alt="ex9_detailed_prompt_image" src="https://github.com/user-attachments/assets/7170966b-c7c2-47c9-93c2-7722866be3de" />
+
+
+## Generated Video Sample
+
+
+https://github.com/user-attachments/assets/8ed75167-bf6d-4ad0-bfd7-54b7501e5038
+
+
+
+
+
+
+
+
+
+## Preview of Video Sample
+
+![Preview frame from the detailed-prompt video](https://private-us-east-1.manuscdn.com/sessionFile/JO0cOSFs9vJRV4FnJY0aWx/sandbox/814e4jlZ4lfvblzS2Av9ya-images_1796724557307_na1fn_L2hvbWUvdWJ1bnR1L0V4OV9HaXRIdWJfU3VibWlzc2lvbi9leDlfdmlkZW9fcHJldmlldw.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvSk8wY09TRnM5dkpSVjRGbkpZMGFXeC9zYW5kYm94LzgxNGU0amxaNGxmdmJselMyQXY5eWEtaW1hZ2VzXzE3OTY3MjQ1NTczMDdfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwwVjRPVjlIYVhSSWRXSmZVM1ZpYldsemMybHZiaTlsZURsZmRtbGtaVzlmY0hKbGRtbGxkdy5wbmciLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2QY5QTL8JSY6C&Signature=MEQCIBB3a~of2vsvvKneVU8oR924-vmIBx7ISWO5aBEfu7ycAiBvtU0MgBVnaaVRGyfeHA0l~Zsmx2wSm32JVqBjjI-zlA__)
+
+
+## Comparison Report
+
+| Feature | Simple-prompt image | Detailed-prompt image | Detailed-prompt video observation |
+|---|---|---|---|
+| Subject | Sunset, mountains, and river are present | Valley, winding river, mountain peak, evergreens, foreground rocks and grasses are specified | A river valley, layered mountains, trees, rocks, and sunset are visible |
+| Composition | Broad, realistic landscape with few placement constraints | Clearer river path, central valley, right-of-center peak, and foreground framing | Wide, steady composition; model used a stationary viewpoint rather than the requested slow push-in |
+| Color and style | Naturalistic golden light and dark mountain silhouettes | Pink-gold sky, violet ridges, painterly storybook style | Warm sunset against cool shadows; slightly stylized digital-art appearance |
+| Motion / coherence | Not applicable to still image | Not applicable to still image | River ripples and reflections move; clouds and grasses shift subtly; scene remains visually consistent with no abrupt cuts |
+
+### Observations
+The simple prompt produced a recognizable sunset mountain-and-river scene but left the style and placement open; the result is more naturalistic. Adding exact locations, colors, foreground details, and painterly style produced a more controlled still image with stronger visual specificity. The detailed video stayed coherent and showed gentle environmental motion, but it did not perform the requested forward camera push. This shows that detailed prompts can guide style and scene content, while specific motion instructions may still be interpreted differently by the model.
+
+Because only one video was generated for this experiment, a measured simple-versus-detailed video comparison was not performed. The still-image pair illustrates prompt specificity, while the single video provides an observed detailed-prompt example.
+
+## Conclusion
+Prompt structure affects how much control the model has over subject details, composition, palette, and style. Detailed prompts made the still-image result more specific and the video scene coherent, but the intended camera movement was not fully followed. Comparing video prompt structures rigorously would require generating and evaluating multiple videos under otherwise consistent conditions.
+
+## Result
+Simple and detailed prompts were tested with still images, and one detailed-prompt video sample was generated and inspected.  
+The detailed prompt improved scene and style specificity; the video remained coherent but did not fully follow the requested camera movement.
